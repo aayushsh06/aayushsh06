@@ -3,10 +3,8 @@
 CS @ University of Michigan ('27) · Jr. SDE III @ Amazon
  
 ### Currently
-- Researching whether LLMs update beliefs like people do. I replicated a human regime-shift detection experiment across 11 models and compared how each one reacts to evidence that the underlying system changed.
+  Studying sequential Bayesian inference and system neglect in LLMs.
   [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7742899) · [Code](https://github.com/aayushsh06/llm-system-neglect)
- 
-Also wrote: [Trading Volume and Calibration in Prediction Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7735339)
  
 ### Stack
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
