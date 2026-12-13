@@ -3,7 +3,8 @@
 CS @ University of Michigan ('27) · Jr. SDE III @ Amazon
  
 ### Currently
-  Studying sequential Bayesian inference and system neglect in LLMs.
+  - Building an algorithmic trading system and backtesting engine in Python, C++, and React
+  - Studying sequential Bayesian inference and system neglect in LLMs.
   [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7742899) · [Code](https://github.com/aayushsh06/llm-system-neglect)
  
 ### Stack
